@@ -396,7 +396,7 @@ footer{border-top:1px solid var(--line);padding:3rem 0;font-size:14px;color:var(
     border-radius: 5px;
     backdrop-filter: blur(5px);
     border: white 1px solid;
-    box-shadow: -1px 0 4px #FFBDBD;
+    box-shadow: -0.7px 0 4px #BDFFD0;
     padding: 0;
   }
   .mobile-ul li:first-child{
@@ -405,7 +405,7 @@ footer{border-top:1px solid var(--line);padding:3rem 0;font-size:14px;color:var(
 
   }
   .wrap-nav2 ul a{
-    color: #4A0101;
+    color: var(--deep-green);
     font-family: poppins;
     font-weight: 800;
     font-size: 1.3rem;
@@ -427,7 +427,7 @@ footer{border-top:1px solid var(--line);padding:3rem 0;font-size:14px;color:var(
 .close-btn{
   width: 1.7rem;
   height: auto;
-  background: linear-gradient(15deg, #610100, #EC2F2C);
+  background: var(--background);
   border: 1px white solid;
   border-radius: 8px;
 }
