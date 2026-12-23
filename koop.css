@@ -6,9 +6,12 @@
   --r:14px; --wrap:min(1120px,100% - 2.5rem);
   --blue-color: #1C8FFF;
   --black-color: rgba(0, 0, 0, 0.56);
-  --background: linear-gradient(15deg, #610100, #E10300);
+  --background: linear-gradient(15deg, #006117, #00E150);
   --blue-box-shadow1: 0 0 10px #1C8FFFB0;
   --blue-box-shadow2: 0 0 20px #128AFFB0;
+  --light-green: #00E150;
+  --mid-green: #05B543;
+  --deep-green: #006117;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
@@ -38,7 +41,7 @@ header{position:sticky;top:0;z-index:15;background:rgba(20,11,8,.32);backdrop-fi
 .brand{display:flex;
 flex-direction: row;
 align-items:center;gap:.6rem;text-decoration:none;font-weight:700;letter-spacing:.02em;
--webkit-text-stroke: red 0.5px;
+-webkit-text-stroke: var(--green) 0.5px;
 }
 .brand span{
   padding-top: .35rem;
@@ -52,10 +55,10 @@ a{
 }
 .nav ul{display:flex;gap:1.6rem;list-style:none;font-size:14px}
 .nav ul a{text-decoration:none;color: #fff}
-.nav ul a:hover{color:var(--ink)}
+.nav ul a:hover{color:var(--light-green)}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;font:900 17px/1 var(--font-body);padding: 1rem 1rem; border-radius:999px;text-decoration:none; cursor:pointer;
-background: linear-gradient(15deg, #610100, #E10300);
-box-shadow: inset -2px 1px 5px #EA0300, inset 3px -3px 6px #480100;
+background: var(--background);
+box-shadow: inset -2px 1px 5px #00EA53, inset 3px -3px 6px #004817;
 font-family: poppins;
 font-weight: 600;
 outline: none;
@@ -65,9 +68,9 @@ transition:transform .2s,background .2s,border-color .2s}
 .btn-red{color:#fff;
   font-weight: 900;
 }
-.btn-red:hover{background:var(--red-2)}
+.btn-red:hover{background:var(--deep-green)}
 .btn-ghost{border-color:var(--line);color: white;background:rgba(246,236,217,.04)}
-.btn-ghost:hover{border-color:var(--ink-3)}
+.btn-ghost:hover{border-color:var(--light-green)}
 .btn-sm{padding:.6rem 1rem;font-size:14px}
 
 /* hero */
@@ -94,7 +97,7 @@ transition:transform .2s,background .2s,border-color .2s}
   color: #fff;
   font-family: 'luckiest guy', Arial, Helvetica, sans-serif;
   font-size: clamp(4.5rem, 12vw, 6rem);
-  -webkit-text-stroke: red 2px;
+  -webkit-text-stroke: var(--mid-green) 2px;
   padding: 0;
 }
 
@@ -125,7 +128,7 @@ font-size:clamp(3rem,8vw,6.2rem);
 line-height:.95;
 letter-spacing:-.01em;
 color: #1C8FFF;
-margin-top: -10px;
+margin-top: -25px;
 }
 
 h1 em{
@@ -136,7 +139,7 @@ color: white;
 
 .lede{font-size:clamp(1rem,1.4vw,1.15rem);
 color: white;
-margin:1.4rem 0 2rem;
+margin: 1.3rem 0 1rem;
 max-width:46ch;
 font-family: quicksand;  
 }
@@ -216,7 +219,7 @@ h2{font-family: caveat;font-weight:700;font-size:clamp(2rem,4vw,3rem);line-heigh
   border-radius:var(--r);
   aspect-ratio:1;
   object-fit:cover;
-  width:100%;
+  width:90%;
   transform: translateY(10px);
   animation: bounce 3s ease-in-out infinite alternate;
 }
@@ -304,7 +307,7 @@ h2{font-family: caveat;font-weight:700;font-size:clamp(2rem,4vw,3rem);line-heigh
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.4rem}
 .step{background:var(--black-color);border:1px solid var(--line);border-radius:var(--r);padding:1.6rem}
 .step .n{font-family: luckiest guy;font-size:2.2rem;color: #fff;line-height:1;
-  -webkit-text-stroke: 1px red;
+  -webkit-text-stroke: 1px var(--mid-green);
 }
 .step h3{font-size:1.15rem;margin:.8rem 0 .4rem;
   color: #fff;
@@ -429,7 +432,7 @@ footer{border-top:1px solid var(--line);padding:3rem 0;font-size:14px;color:var(
   border-radius: 8px;
 }
 .sticky-btn span{
-  font-size: 0.85rem;
+  font-size: 1.2rem;
   
 }
 
@@ -504,7 +507,9 @@ padding: 0.7rem 0;
 }
 
 @media (max-width: 415px){
-  .token-name{font-size:5.2rem}
+  .token-name{font-size:6.5rem;
+    margin: .8rem 0 0 0;
+  }
   h1{font-size:2.6rem}
   .cta .btn{width:100%}
   .eyebrow, .first-eyebrow, .third-eyebrow{width:auto;max-width:100%}
